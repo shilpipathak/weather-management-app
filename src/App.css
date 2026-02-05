@@ -1,4 +1,4 @@
-.App {
+/*.App {
   text-align: center;
 }
 
@@ -35,4 +35,32 @@
   to {
     transform: rotate(360deg);
   }
+}*/
+
+.weather-container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ADDBF8;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.weather-info {
+  margin-top: 15px;
+  text-align: center;
+}
+
+input[type="text"]{
+  padding: 10px;
+}
+.weather-container input{
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+.weather-container button{
+  padding: 8px;
+  cursor: pointer;
 }
